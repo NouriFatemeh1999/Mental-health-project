@@ -1,0 +1,201 @@
+/* General Styles */
+.student-profile-page {
+    font-family: 'Arial', sans-serif;
+    color: #333;
+    background-color: #f8f9fa;
+    padding: 20px;
+  }
+  
+  .student-content {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  /* Hero Section */
+  .student-hero {
+    background-color: #6c63ff;
+    color: #fff;
+    text-align: center;
+    padding: 50px 20px;
+    border-radius: 8px;
+  }
+  
+  .student-hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+  }
+  
+  .student-hero p {
+    font-size: 1.2rem;
+    margin-bottom: 0;
+  }
+  
+  /* Profile Details Section */
+  .student-details-container {
+    background: #fff;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+    min-height: 300px; /* Ensures sufficient height for centering */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .student-info {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    justify-content: center; 
+    margin-top: 20px;
+  }
+  
+  .student-info .avatar {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+    border: 3px solid #6c63ff;
+  }
+  
+  .student-info h2 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 5px;
+  }
+  
+  .student-info p {
+    font-size: 1rem;
+    color: #666;
+  }
+  
+  .upload-button {
+    margin-top: 10px;
+    padding: 8px 15px;
+    background-color: #6c63ff;
+    color: #fff;
+    font-size: 0.9rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    position: relative;
+    display: inline-block;
+  }
+  
+  .upload-button input {
+    position: absolute;
+    opacity: 0;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+  }
+  
+  /* About Section */
+  .student-about {
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+  }
+  
+  .about-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+  }
+  
+  .about-header h3 {
+    font-size: 1.3rem;
+    font-weight: bold;
+  }
+  
+  .edit-btn {
+    background-color: #ffc107;
+    color: #333;
+    font-size: 0.9rem;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .edit-btn:hover {
+    background-color: #e0a800;
+  }
+  
+  .about-edit-container {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .about-me-textarea {
+    width: 100%;
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin-bottom: 10px;
+  }
+  
+  .save-btn {
+    background-color: #28a745;
+    color: #fff;
+    font-size: 0.9rem;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .save-btn:hover {
+    background-color: #218838;
+  }
+  
+  /* Chats Section */
+  .student-chats {
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .student-chats h3 {
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+  }
+  
+  .chat {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    padding: 10px;
+    background-color: #f5f5f5;
+    border-radius: 5px;
+  }
+  
+  .chat-username {
+    font-weight: bold;
+    color: #333;
+  }
+  
+  .chat p {
+    flex: 1;
+    margin: 0 10px;
+    color: #555;
+  }
+  
+  .chat-time {
+    font-size: 0.8rem;
+    color: #999;
+  }
+  

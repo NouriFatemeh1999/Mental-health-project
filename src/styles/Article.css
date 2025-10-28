@@ -1,0 +1,122 @@
+/* Main container styling */
+.articles-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+  }
+  
+  /* Header section */
+  .articles-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 10px;
+  }
+  
+  .articles-header h1 {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+  }
+  
+  .articles-header nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+  
+  .articles-header nav a {
+    text-decoration: none;
+    color: #007BFF;
+    font-size: 16px;
+    font-weight: bold;
+  }
+  
+  .articles-header .icon {
+    font-size: 20px;
+    cursor: pointer;
+  }
+  
+  /* Articles list container */
+  .articles-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 20px;
+    justify-content: space-between;
+  }
+  
+  /* Individual article card */
+  .article-card {
+    width: 48%; /* Two cards per row */
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background-color: #fff;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  
+  .article-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);
+  }
+  
+  .article-image img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+  }
+  
+  .article-info {
+    padding: 15px;
+    text-align: center;
+  }
+  
+  .article-info h3 {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 10px;
+  }
+  
+  .article-info p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 15px;
+  }
+  
+  .view-button {
+    padding: 10px 20px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+  }
+  
+  .view-button:hover {
+    background-color: #0056b3;
+  }
+  
+  /* Responsive design for smaller screens */
+  @media (max-width: 768px) {
+    .article-card {
+      width: 100%;
+    }
+  
+    .articles-header h1 {
+      font-size: 20px;
+    }
+  
+    .articles-header nav {
+      gap: 10px;
+    }
+  
+    .articles-header nav a {
+      font-size: 14px;
+    }
+  }
+  

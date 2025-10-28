@@ -1,0 +1,197 @@
+/* Mentor Section */
+.mentor-info {
+    font-family: 'Arial', sans-serif;
+    color: #333;
+    padding: 2rem;
+    text-align: center;
+  }
+  
+  .mentor-header {
+    margin-bottom: 2rem;
+  }
+  
+  .mentor-image {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 1rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  }
+  
+  .mentor-name {
+    font-size: 2rem;
+    font-weight: bold;
+  }
+  
+  .mentor-rating {
+    color: #ffa500;
+    margin: 0.5rem 0;
+  }
+  
+  .mentor-description {
+    font-size: 1rem;
+    color: #666;
+  }
+  
+  /* Reviews Section */
+  .reviews-container {
+    margin-top: 3rem;
+  }
+  
+  .reviews-header {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+  }
+  
+  .reviews-scroll {
+    display: flex;
+    gap: 1rem;
+    overflow-x: auto;
+    padding: 1rem;
+    scroll-snap-type: x mandatory;
+  }
+  
+  .reviews-scroll::-webkit-scrollbar {
+    height: 8px;
+  }
+  
+  .reviews-scroll::-webkit-scrollbar-thumb {
+    background-color: #ccc;
+    border-radius: 4px;
+  }
+  
+  .review-card {
+    flex: 0 0 auto;
+    min-width: 250px;
+    max-width: 300px;
+    padding: 1rem;
+    background: #f9f9f9;
+    border-radius: 12px;
+    text-align: left;
+    scroll-snap-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .review-card.active {
+    transform: scale(1.1);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  }
+  
+  .reviewer-name {
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .review-rating {
+    color: #ffa500;
+    margin-bottom: 0.5rem;
+  }
+  
+  .review-text {
+    font-size: 0.9rem;
+    color: #555;
+    line-height: 1.4;
+  }
+/* Mentor Section */
+.mentor-info {
+    font-family: 'Arial', sans-serif;
+    color: #333;
+    padding: 2rem;
+    text-align: center;
+  }
+  
+  .mentor-header {
+    margin-bottom: 2rem;
+  }
+  
+  .mentor-image {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 1rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  }
+  
+  .mentor-name {
+    font-size: 2rem;
+    font-weight: bold;
+  }
+  
+  .mentor-rating {
+    color: #ffa500;
+    margin: 0.5rem 0;
+  }
+  
+  .mentor-description {
+    font-size: 1rem;
+    color: #666;
+  }
+  
+  /* Reviews Section */
+  .reviews-container {
+    margin-top: 3rem;
+  }
+  
+  .reviews-header {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+  }
+  
+  .reviews-scroll {
+    display: flex;
+    gap: 1rem;
+    overflow-x: auto;
+    padding: 1rem;
+    scroll-snap-type: x mandatory;
+  }
+  
+  .reviews-scroll::-webkit-scrollbar {
+    height: 8px;
+  }
+  
+  .reviews-scroll::-webkit-scrollbar-thumb {
+    background-color: #ccc;
+    border-radius: 4px;
+  }
+  
+  .review-card {
+    flex: 0 0 auto;
+    min-width: 250px;
+    max-width: 300px;
+    padding: 1rem;
+    background: #f9f9f9;
+    border-radius: 12px;
+    text-align: left;
+    scroll-snap-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .review-card.active {
+    transform: scale(1.1);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  }
+  
+  .reviewer-name {
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .review-rating {
+    color: #ffa500;
+    margin-bottom: 0.5rem;
+  }
+  
+  .review-text {
+    font-size: 0.9rem;
+    color: #555;
+    line-height: 1.4;
+  }
+    
