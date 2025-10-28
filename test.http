@@ -1,0 +1,235 @@
+POST http://localhost:3000/api/register/student
+Content-Type: application/json
+
+{
+  "name": "charlotte",
+  "surname": "Jane",
+  "email": "charl@example.com",
+  "age": 25,
+  "city": "Torino",
+  "country": "Italy",
+  "university": "University of Turin",
+  "photo": "charlotte.jpg",
+  "username": "student1",
+  "password": "1234567890"
+}
+
+POST http://localhost:3000/api/register/mentors
+Content-Type: application/json
+
+{
+  "name": "Dr. Steven",
+  "surname": "Strange",
+  "email": "steven.strange@example.com",
+  "job": "Psychologist",
+  "city": "Torino",
+  "country": "Italy",
+  "rating": 5,
+  "isVerified": true,
+  "certificate": "certificate.jpg",
+  "description": "Experienced psychologist in mental health.",
+  "photo": "steven.jpg",
+  "username": "mentor1",
+  "password": "1234567890"
+}
+
+POST http://localhost:3000/api/login
+Content-Type: application/json
+
+{
+  "username" : "testuser"
+  "email": "testuser@example.com",
+  "password": "SecurePassword123!"
+}
+
+ ### get mentor profile
+
+GET http://localhost:5001/api/mentors/profile/1
+Content-Type: application/json
+
+put http://localhost:5001/api/mentors/profile
+Content-Type: application/json
+
+{
+  "username": "mentor1",
+  "description": "Updated description",
+  "photo": "updatedPhoto.jpg"
+}
+
+GET http://localhost:5001/api/students/profile/1
+Content-Type: application/json
+
+put http://localhost:5001/api/students/profile
+Content-Type: application/json
+
+{
+  "username": "student1",
+  "photo": "updatedPhoto.jpg"
+}
+
+
+### Get all categories
+GET http://localhost:5001/categories
+
+### Add a new category
+POST http://localhost:5001/categories
+Content-Type: application/json
+
+{
+  "name": "history"
+}
+
+
+### Delete a category by ID
+DELETE http://localhost:5001/categories/1
+
+### Add a new article
+POST http://localhost:5001/articles
+Content-Type: application/json
+
+{
+  "preview": "Preview for culture article.",
+  "content": "Full content of the article 1.",
+  "author": "Max",
+  "dateWritten": "2024-12-20",
+  "rating": 4,
+  "categoryId": 1
+}
+
+### Add a new article
+POST http://localhost:5001/articles
+Content-Type: application/json
+
+{
+  "preview": "Preview for language article 2.",
+  "content": "Full content of the language article 2.",
+  "author": "Aurthur",
+  "dateWritten": "2024-12-21",
+  "rating": 5,
+  "categoryId": 2
+}
+
+### Add a new article
+POST http://localhost:5001/articles
+Content-Type: application/json
+
+{
+  "preview": "Preview for history article",
+  "content": "Full content of the history article.",
+  "author": "Aurthur",
+  "dateWritten": "2025-1-1",
+  "rating": 3,
+  "categoryId": 2
+}
+
+### Get the 3 most recent articles
+GET http://localhost:5001/articles/recent
+
+### Get all articles for a category
+GET http://localhost:5001/articles/category/1
+
+### Get the added article by ID
+GET http://localhost:5001/articles/1
+
+### Delete an article 
+DELETE http://localhost:5001/articles/1
+
+### get all students
+GET http://localhost:5001/students
+
+
+### Add a new student
+POST http://localhost:5001/students/register
+Content-Type: application/json
+
+{
+  "name": "sarah",
+  "surname": "johnson",
+  "email": "sarah@example.com",
+  "age": 23,
+  "city": "Milano",
+  "country": "Italy",
+  "university": "University of Milan",
+  "photo": "sarah.jpg",
+  "username": "student1",
+  "password": "1234567890"
+}
+
+### Add a new student 2
+POST http://localhost:5001/students/register
+Content-Type: application/json
+
+{
+  "name": "charlotte",
+  "surname": "jane",
+  "email": "charl@example.com",
+  "age": 24,
+  "city": "Torino",
+  "country": "Italy",
+  "university": "University of Turin",
+  "photo": "charlotte.jpg",
+  "username": "student2",
+  "password": "1234567890"
+}
+
+### Get the added student by ID
+GET http://localhost:5001/students/1
+
+### get all mentors
+GET http://localhost:5001/mentors
+
+### Add a new mentor
+POST http://localhost:5001/mentors/register
+Content-Type: application/json
+
+{
+  "name": "Dr. Emily",
+  "surname": "Smith",
+  "email": "emily.smith@example.com",
+  "job": "Psychologist",
+  "city": "Torino",
+  "country": "Italy",
+  "rating": 5,
+  "isVerified": true,
+  "certificate": "certificate.jpg",
+  "description": "Experienced psychologist in depression",
+  "photo": "emily.jpg"
+}
+
+### Get the added mentor by ID
+GET http://localhost:5001/mentors/1
+
+
+### get all chats
+GET http://localhost:5001/chats
+
+### Add a new chat
+POST http://localhost:5001/chats
+Content-Type: application/json
+
+{
+  "studentId": 1,
+  "mentorId": 2,
+  "message": "Hello Dr. emily, I need help with my mental health."
+}
+
+
+
+### get chat messages between a student and a mentor
+GET http://localhost:5001/chats/1/2
+
+### get all chats for a student
+GET http://localhost:5001/chats/student/1
+
+### get all reviews for an article
+GET http://localhost:5001/articles/1/reviews
+
+### post a review for an article
+POST http://localhost:5001/articles/1/reviews
+Content-Type: application/json
+
+{
+  "studentId": 2,
+  "text": "Great article!",
+  "rating": 4,
+}
